@@ -1,0 +1,43 @@
+# git and github commands and logic
+
+1. `mkdir + folder name` : this is used to make a directory  
+   (mkdir and then a name)
+
+2. `cd + folder name` : this is used to make your current directory this one  
+   use `cd ..` to get out of the directory
+
+3. `touch + file name` : this is used to create new empty file of any kind
+
+4. `git init` : this creates a hidden git directory (`.git`)  
+   you do this before starting a new project to let git track, add, commit  
+   using commands such as:
+
+   i. `git add .` : stages all the changes  
+   (if you want a specific file  
+   to be staged then use  
+   `git add + file name`)
+
+   ii. `git commit -m "+ a message for remembrance"`  
+   this will create a check point
+
+5. `git log` : This is the log of git duh  
+   (use `git checkout + "the majig code"`)
+
+6. `cd ~` : this gets you to the users home directory if you are in any other directory  
+   and wants to go back to 0
+
+7. to create a repo from scratch in command line
+
+   ```bash
+   echo "# learningGit" >> README.md
+   git init
+   git add README.md
+   git commit -m "first commit"
+   git branch -M main
+   git remote add origin https://github.com/anuraag-dev/learningGit.git
+   git push -u origin main
+8. to push existing repo using command line
+   ```bash
+    git remote add origin https://github.com/anuraag-dev/learningGit.git
+    git branch -M main
+    git push -u origin main
